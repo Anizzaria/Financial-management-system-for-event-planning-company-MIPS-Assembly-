@@ -1,4 +1,4 @@
-# The Above file contains detailed code for this project.
+# The Above file contains the code for this project.
 
 
 #Enjoy!
